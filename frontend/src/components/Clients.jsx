@@ -43,7 +43,7 @@ export const Clients = () => (
     <div className="mt-14 grid grid-cols-2 gap-px border border-white/10 bg-black/10 md:grid-cols-3 lg:grid-cols-6">
       {CLIENTS.map((c, i) => <Tile key={c.name} c={c} i={i} />)}
       <div data-testid="client-tile-more" className="flex min-h-[170px] flex-col justify-between bg-[#FF5C00] p-4 text-black sm:min-h-[200px] sm:p-6">
-        <span className="font-mono text-[11px] uppercase tracking-[0.2em]">{CLIENTS.length}+ clients</span>
+        <span className="font-mono text-[11px] uppercase tracking-[0.2em]">90+ clients</span>
         <span className="font-display text-3xl font-black uppercase leading-[0.95] sm:text-4xl">And many more</span>
       </div>
     </div>

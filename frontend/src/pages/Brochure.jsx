@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, Printer } from "lucide-react";
 import { LogoMark } from "../components/Logo";
-import { COMPANY, SERVICES, INDUSTRIES, PROCESS, VALUES, CLIENTS } from "../data/content";
+import { COMPANY, SERVICES, INDUSTRIES, PROCESS, VALUES, CLIENTS, STATS } from "../data/content";
 
 const W = 794;
 const H = 1123;
@@ -45,6 +45,14 @@ const Cover = () => (
         <div className="font-mono text-xs uppercase tracking-[0.3em] text-zinc-300">Company Profile · Since {COMPANY.est}</div>
       </div>
       <div>
+        <div className="mb-10 flex gap-10" data-testid="brochure-cover-stats">
+          {STATS.slice(0, 3).map((s) => (
+            <div key={s.label} className="border-l-2 border-[#FF5C00] pl-4">
+              <div className="font-display text-5xl font-black leading-none">{s.value}</div>
+              <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-300">{s.label}</div>
+            </div>
+          ))}
+        </div>
         <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Insulation & Industrial Finishing Contractors</div>
         <h1 className="mt-6 font-display text-[112px] font-black uppercase leading-[0.85] tracking-tight">National<br />Industrial<br /><span className="text-[#FF5C00]">Works</span></h1>
         <div className="mt-8 flex flex-wrap gap-2">

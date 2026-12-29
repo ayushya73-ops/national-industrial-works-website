@@ -92,8 +92,8 @@ export const VALUES = [
 
 export const STATS = [
   { value: "30", label: "Years since 1996" },
-  { value: "[XX]+", label: "Projects completed" },
-  { value: "[XX]+", label: "Happy clients" },
+  { value: "60+", label: "Projects completed" },
+  { value: "90+", label: "Happy clients" },
   { value: "6", label: "Core services" },
 ];
 

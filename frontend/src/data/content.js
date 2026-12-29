@@ -2,8 +2,8 @@ export const COMPANY = {
   name: "National Industrial Works",
   short: "NIW",
   tagline: "Insulation · Ceiling · Flooring · Coating",
-  address: "[Office address — to be shared]",
-  phone: "[+91 XXXXX XXXXX]",
+  address: "B-401, Sky City Arcade, Near Jain Derasar, Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058",
+  phone: "+91-9825170291 / +91-9898239345",
   email: "[email@yourcompany.com]",
   hours: "[Working hours — to be shared]",
 };

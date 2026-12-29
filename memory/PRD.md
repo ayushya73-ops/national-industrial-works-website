@@ -25,6 +25,7 @@
 - 2026-12-29: Baxter official logo (SVG from baxter.com). New /why-insulation education page (basics, interactive bare vs insulated pipe, benefits, risks, which-service finder, FAQ, CTA); "Why Insulate?" in header nav; Lenis moved to hooks/useLenis
 - 2026-12-29: All client logos shown in full colour (Intas blue, Kitten Oncology purple originals); added Chiripal Poly Films Ltd. (Bareja Plant); client grid 2/3/6 cols, brochure 9 cols
 - 2026-12-29: Added Sayaji Industries Ltd. (Maize Products, SVG logo from sayajigroup.in); removed Texworld Fashions
+- 2026-12-29: Real office address (B-401 Sky City Arcade, Shela, Ahmedabad 380058) and mobiles (+91-9825170291 / +91-9898239345) added; email, hours, stats still placeholders
 
 ## Backlog
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares

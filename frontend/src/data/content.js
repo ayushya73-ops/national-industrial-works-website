@@ -98,7 +98,7 @@ export const STATS = [
 export const CLIENTS = [
   { name: "Zydus Lifesciences Ltd.", short: "Zydus", note: "formerly Zydus Cadila" },
   { name: "Intas Pharmaceuticals Ltd.", short: "Intas", logo: "intas.png" },
-  { name: "Baxter Pharmaceuticals India Pvt. Ltd.", short: "Baxter" },
+  { name: "Baxter Pharmaceuticals India Pvt. Ltd.", short: "Baxter", logo: "baxter.svg" },
   { name: "Kamla Amrut Pharmaceuticals LLP", short: "Kamla Amrut", note: "Kaplife", logo: "kaplife.png" },
   { name: "INDBEST Healthcare Pvt. Ltd.", short: "INDBEST", logo: "indbest.png" },
   { name: "Kitten Oncology", short: "Kitten Oncology", logo: "kitten.png" },
@@ -108,6 +108,7 @@ export const CLIENTS = [
   { name: "MaheshRaj Chemicals Pvt. Ltd.", short: "MaheshRaj", logo: "maheshraj.png" },
   { name: "MSN Intermediates Pvt. Ltd.", short: "MSN Intermediates" },
   { name: "Hexa Biochem", short: "Hexa Biochem", note: "Chiripal Group", logo: "hexa.png" },
+  { name: "Chiripal Poly Films Ltd.", short: "Chiripal", note: "Bareja Plant", logo: "chiripal.png" },
   { name: "Resipol Adhesives Pvt. Ltd.", short: "Resipol" },
   { name: "Vishal Fabrics Ltd.", short: "Vishal Fabrics", logo: "vishal.png" },
   { name: "Mangal Textile Mills (India) Pvt. Ltd.", short: "Mangal Textile", note: "Sekhani Group", logo: "sekhani.png" },

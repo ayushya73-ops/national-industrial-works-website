@@ -15,7 +15,7 @@ const Tile = ({ c, i }) => (
     <div className="flex flex-1 items-center justify-center">
       {c.logo ? (
         <img src={`/img/clients/${c.logo}`} alt={c.name} loading="lazy"
-          className="max-h-16 max-w-[85%] object-contain grayscale transition-[filter,transform] duration-500 group-hover:scale-105 group-hover:grayscale-0 sm:max-h-20" />
+          className="max-h-16 max-w-[85%] object-contain transition-transform duration-500 group-hover:scale-105 sm:max-h-20" />
       ) : (
         <span className="text-center font-display text-2xl font-black uppercase leading-none tracking-tight sm:text-3xl">{c.short}</span>
       )}
@@ -40,12 +40,12 @@ export const Clients = () => (
         <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">Pharma, chemical, energy and textile manufacturers trust National Industrial Works with their plants.</p>
       </Reveal>
     </div>
-    <div className="mt-14 grid grid-cols-2 gap-px border border-white/10 bg-black/10 md:grid-cols-4">
+    <div className="mt-14 grid grid-cols-2 gap-px border border-white/10 bg-black/10 md:grid-cols-3 lg:grid-cols-6">
       {CLIENTS.map((c, i) => <Tile key={c.name} c={c} i={i} />)}
-    </div>
-    <div data-testid="client-tile-more" className="flex items-center justify-between bg-[#FF5C00] px-6 py-5 text-black">
-      <span className="font-display text-2xl font-black uppercase sm:text-3xl">And many more</span>
-      <span className="font-mono text-xs uppercase tracking-[0.2em]">{CLIENTS.length}+ industrial clients</span>
+      <div data-testid="client-tile-more" className="flex min-h-[170px] flex-col justify-between bg-[#FF5C00] p-4 text-black sm:min-h-[200px] sm:p-6">
+        <span className="font-mono text-[11px] uppercase tracking-[0.2em]">{CLIENTS.length}+ clients</span>
+        <span className="font-display text-3xl font-black uppercase leading-[0.95] sm:text-4xl">And many more</span>
+      </div>
     </div>
   </section>
 );

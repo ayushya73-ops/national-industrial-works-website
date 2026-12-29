@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
 import { scrollToId } from "./Reveal";
@@ -15,8 +15,11 @@ const NAV = [
 
 export const Header = () => {
   const [open, setOpen] = useState(false);
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
   const go = (id) => {
     setOpen(false);
+    if (pathname !== "/") { navigate(`/#${id}`); return; }
     scrollToId(id);
   };
   return (
@@ -31,6 +34,10 @@ export const Header = () => {
               <span className="absolute -bottom-1 left-0 h-px w-0 bg-[#FF5C00] transition-[width] duration-300 group-hover:w-full" />
             </button>
           ))}
+          <Link to="/why-insulation" data-testid="nav-why-link"
+            className={`font-mono text-xs uppercase tracking-[0.2em] transition-colors hover:text-white ${pathname === "/why-insulation" ? "text-[#FF5C00]" : "text-[#E5A93C]"}`}>
+            Why Insulate?
+          </Link>
         </nav>
         <div className="flex items-center gap-3">
           <Link to="/brochure" data-testid="nav-brochure-link"
@@ -48,6 +55,7 @@ export const Header = () => {
             <button key={id} onClick={() => go(id)} data-testid={`mobile-nav-${id}-link`}
               className="block w-full py-3 text-left font-display text-3xl font-bold uppercase">{label}</button>
           ))}
+          <Link to="/why-insulation" onClick={() => setOpen(false)} data-testid="mobile-nav-why-link" className="block w-full py-3 text-left font-display text-3xl font-bold uppercase text-[#E5A93C]">Why Insulate?</Link>
           <Link to="/brochure" data-testid="mobile-nav-brochure-link" className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#FF5C00] px-5 py-3 font-mono text-xs font-semibold uppercase tracking-[0.15em] text-black">
             View Brochure <ArrowUpRight size={14} />
           </Link>

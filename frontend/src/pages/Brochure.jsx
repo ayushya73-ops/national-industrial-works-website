@@ -126,15 +126,15 @@ const ReachPage = () => (
     </div>
     <div className="mt-6 border-t border-black/15 pt-5" data-testid="brochure-clients">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Trusted by</div>
-      <div className="mt-3 grid grid-cols-8 gap-1.5">
+      <div className="mt-3 grid grid-cols-9 gap-1.5">
         {CLIENTS.map((c) => (
           <div key={c.name} className="flex h-[46px] items-center justify-center border border-black/10 bg-white px-1.5">
             {c.logo ? <img src={`/img/clients/${c.logo}`} alt={c.name} className="max-h-[30px] max-w-full object-contain" />
               : <span className="text-center font-display text-[11px] font-black uppercase leading-none">{c.short}</span>}
           </div>
         ))}
+        <div className="flex h-[46px] items-center justify-center bg-[#FF5C00] px-1.5 text-center font-display text-[11px] font-black uppercase leading-none text-black">& many more</div>
       </div>
-      <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-[#FF5C00]">& many more</div>
     </div>
     <div className="mt-auto bg-[#08090B] p-10 text-white">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">04 — Get in touch</div>

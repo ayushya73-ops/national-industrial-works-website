@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import Lenis from "lenis";
+import { useLocation } from "react-router-dom";
 import { Header } from "../components/Header";
 import { Hero } from "../components/Hero";
 import { EditorialMarquee } from "../components/EditorialMarquee";
@@ -11,16 +11,17 @@ import { Process } from "../components/Process";
 import { BrochureCTA } from "../components/BrochureCTA";
 import { Contact } from "../components/Contact";
 import { Footer } from "../components/Footer";
+import { scrollToId } from "../components/Reveal";
+import { useLenis } from "../hooks/useLenis";
 
 export default function Home() {
+  useLenis();
+  const { hash } = useLocation();
   useEffect(() => {
-    const lenis = new Lenis({ lerp: 0.08 });
-    window.__lenis = lenis;
-    let id;
-    const raf = (t) => { lenis.raf(t); id = requestAnimationFrame(raf); };
-    id = requestAnimationFrame(raf);
-    return () => { cancelAnimationFrame(id); lenis.destroy(); window.__lenis = null; };
-  }, []);
+    if (!hash) return undefined;
+    const t = setTimeout(() => scrollToId(hash.slice(1)), 400);
+    return () => clearTimeout(t);
+  }, [hash]);
   return (
     <main className="overflow-x-hidden">
       <Header />

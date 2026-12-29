@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal, Eyebrow, scrollToId } from "./Reveal";
@@ -59,6 +60,9 @@ export const Services = () => (
         </Reveal>
         <Reveal delay={0.1}>
           <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">From the pipe rack and air ducts to the ceiling grid and the floor you walk on — we handle the full envelope.</p>
+          <Link to="/why-insulation" data-testid="services-why-link" className="mt-4 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-[#E5A93C] hover:text-white">
+            New to insulation? Learn why it matters <ArrowUpRight size={14} />
+          </Link>
         </Reveal>
       </div>
       <div className="mt-14 grid grid-cols-1 gap-4 md:auto-rows-[340px] md:grid-cols-12">

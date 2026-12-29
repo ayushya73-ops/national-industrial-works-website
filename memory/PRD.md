@@ -22,6 +22,9 @@
 - Printable brochure page, admin enquiries inbox
 - 2026-12-29: Client names verified online & corrected; 11 real logos saved locally (public/img/clients); text tiles for Zydus, Baxter, MSN, Resipol, Texworld (no clean logo file found); Antelopus Selan Energy + S.Mark Oil Field Engineering added; 6th service "Ducting & Duct Insulation" added (bento 7/5/5 + 4/4/4, brochure)
 
+- 2026-12-29: Baxter official logo (SVG from baxter.com). New /why-insulation education page (basics, interactive bare vs insulated pipe, benefits, risks, which-service finder, FAQ, CTA); "Why Insulate?" in header nav; Lenis moved to hooks/useLenis
+- 2026-12-29: All client logos shown in full colour (Intas blue, Kitten Oncology purple originals); added Chiripal Poly Films Ltd. (Bareja Plant); client grid 2/3/6 cols, brochure 9 cols
+
 ## Backlog
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries

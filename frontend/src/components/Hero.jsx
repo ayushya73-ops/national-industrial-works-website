@@ -82,7 +82,7 @@ export const Hero = () => (
       <div className="lg:col-span-7 lg:pt-10">
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }}
           className="font-mono text-xs uppercase tracking-[0.3em] text-zinc-400">
-          <span className="text-[#FF5C00]">●</span> Insulation & Industrial Finishing Contractors
+          <span className="text-[#FF5C00]">●</span> Insulation & Industrial Finishing Contractors · Since 1996
         </motion.div>
         <h1 data-testid="hero-headline" className="mt-8 font-display text-[17vw] font-black uppercase leading-[0.86] tracking-tight sm:text-[7rem] lg:text-[8.6rem]">
           {LINES.map((l, i) => (

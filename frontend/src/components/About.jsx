@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Reveal, Eyebrow } from "./Reveal";
-import { VALUES, STATS } from "../data/content";
+import { VALUES, STATS, COMPANY } from "../data/content";
 
 export const About = () => {
   const ref = useRef(null);
@@ -25,8 +25,12 @@ export const About = () => {
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="mt-8 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-              National Industrial Works is an insulation and industrial finishing contractor. We protect pipelines and equipment from heat loss and condensation, control noise, and build ceilings, raised floors and epoxy surfaces that look sharp and last — for plants, warehouses, offices and commercial spaces.
+            <div className="mt-8 flex items-center gap-4" data-testid="about-established">
+              <span className="border border-[#FF5C00] px-3 py-1 font-mono text-xs uppercase tracking-[0.25em] text-[#FF5C00]">Est. {COMPANY.est}</span>
+              <span className="h-px flex-1 bg-white/10" />
+            </div>
+            <p data-testid="about-history" className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+              {COMPANY.history}
             </p>
           </Reveal>
           <div className="mt-12 grid gap-px bg-white/10 sm:grid-cols-2">

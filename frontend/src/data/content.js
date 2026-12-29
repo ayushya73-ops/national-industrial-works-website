@@ -6,6 +6,8 @@ export const COMPANY = {
   phone: "+91-9825170291 / +91-9898239345",
   email: "niw.enquiry@gmail.com",
   hours: "9:00 AM – 8:00 PM",
+  est: "1996",
+  history: "National Industrial Works was established in 1996. Over nearly three decades since then, we have built a well-experienced team of supervisors and skilled workers. We always try to anticipate problems and avoid setting up situations that could lead to complaints. Our clear vision is to provide customised services based on the exact need of every customer.",
 };
 
 export const SERVICES = [
@@ -89,7 +91,7 @@ export const VALUES = [
 ];
 
 export const STATS = [
-  { value: "[XX]+", label: "Years of experience" },
+  { value: "30", label: "Years since 1996" },
   { value: "[XX]+", label: "Projects completed" },
   { value: "[XX]+", label: "Happy clients" },
   { value: "6", label: "Core services" },

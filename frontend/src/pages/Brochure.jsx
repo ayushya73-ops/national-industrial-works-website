@@ -42,7 +42,7 @@ const Cover = () => (
     <div className="relative flex h-full flex-col justify-between p-14">
       <div className="flex items-center gap-4">
         <LogoMark size={56} />
-        <div className="font-mono text-xs uppercase tracking-[0.3em] text-zinc-300">Company Profile · 2026</div>
+        <div className="font-mono text-xs uppercase tracking-[0.3em] text-zinc-300">Company Profile · Since {COMPANY.est}</div>
       </div>
       <div>
         <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Insulation & Industrial Finishing Contractors</div>
@@ -61,11 +61,9 @@ const Cover = () => (
 
 const AboutPage = () => (
   <div className="flex h-full flex-col p-14">
-    <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">01 — About us</div>
+    <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">01 — About us · Est. {COMPANY.est}</div>
     <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">One contractor.<br />Six specialities.</h2>
-    <p className="mt-6 text-[15px] leading-relaxed text-zinc-700">
-      National Industrial Works is an insulation and industrial finishing contractor. We protect pipelines and equipment from heat loss and condensation, control noise, and build ceilings, raised floors and epoxy surfaces that look sharp and last — for plants, warehouses, offices and commercial spaces.
-    </p>
+    <p className="mt-6 text-[15px] leading-relaxed text-zinc-700">{COMPANY.history}</p>
     <div className="mt-8 h-[300px] overflow-hidden" style={{ clipPath: "polygon(0 0, 92% 0, 100% 14%, 100% 100%, 0 100%)" }}>
       <img src="/img/team.jpg" alt="" className="h-full w-full object-cover" />
     </div>

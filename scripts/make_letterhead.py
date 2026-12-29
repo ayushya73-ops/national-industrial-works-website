@@ -21,7 +21,7 @@ c.drawString(M + 58, top - 22, "NATIONAL INDUSTRIAL")
 spaced(c, "BS", 9.5, M + 59, top - 40, "WORKS", 4.2, HOT)
 
 rx = W - M
-spaced(c, "BS", 7, rx, top - 8, "INSULATION & INDUSTRIAL FINISHING CONTRACTORS", 1.4, GREY, right=True)
+spaced(c, "BS", 7, rx, top - 8, "INSULATION & INDUSTRIAL FINISHING CONTRACTORS  ·  EST. 1996", 1.4, GREY, right=True)
 c.setFont("BM", 9.5)
 c.setFillColor(INK)
 c.drawRightString(rx, top - 24, PHONE)

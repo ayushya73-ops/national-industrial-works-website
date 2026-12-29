@@ -35,6 +35,7 @@
 - 2026-12-29: HD logo files in /frontend/public/logo (mark 2048px PNG + SVG, full logo 3278x760 transparent/white/dark) via /app/scripts/make_logo_files.py
 - 2026-12-29: Company history (Est. 1996) added to website About, hero eyebrow, brochure cover/page 2 & PDF, letterhead header; stat "30 Years since 1996"
 - 2026-12-29: Stats 60+ projects, 90+ clients (website About, client grid tile, brochure cover stats row + PDF regenerated). No placeholders left except visiting-card name/designation.
+- 2026-12-29: Vector logo PDF /logo/NIW-Logo.pdf (3 pages: white, dark, icon) via /app/scripts/make_logo_pdf.py
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries
 - P2: SEO setup, project detail pages

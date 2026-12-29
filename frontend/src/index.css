@@ -88,6 +88,8 @@ body {
     .no-print { display: none !important; }
     .print-reset { transform: none !important; height: auto !important; width: auto !important; }
     .a4-page { break-after: page; margin: 0 !important; box-shadow: none !important; }
+    .print-reset { margin: 0 !important; }
+    .print-reset:last-child .a4-page { break-after: auto; }
     * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
 }
 

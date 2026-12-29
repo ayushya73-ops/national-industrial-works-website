@@ -14,9 +14,9 @@ export const BrochureCTA = () => (
           <Link to="/brochure" data-testid="open-brochure-button" className="inline-flex items-center gap-3 rounded-full bg-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-white transition-transform hover:-translate-y-0.5">
             Open brochure <ArrowUpRight size={16} />
           </Link>
-          <Link to="/brochure?print=1" data-testid="download-brochure-button" className="inline-flex items-center gap-3 rounded-full border border-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-black hover:text-white">
-            Save as PDF <Download size={16} />
-          </Link>
+          <a href="/NIW-Company-Brochure.pdf" download data-testid="download-brochure-button" className="inline-flex items-center gap-3 rounded-full border border-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-black hover:text-white">
+            Download PDF <Download size={16} />
+          </a>
         </div>
       </Reveal>
       <div className="relative flex h-[340px] items-center justify-center [perspective:1400px] sm:h-[420px]">

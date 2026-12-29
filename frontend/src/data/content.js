@@ -4,7 +4,7 @@ export const COMPANY = {
   tagline: "Insulation · Ceiling · Flooring · Coating",
   address: "B-401, Sky City Arcade, Near Jain Derasar, Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058",
   phone: "+91-9825170291 / +91-9898239345",
-  email: "enquiry@niw.com",
+  email: "niw.enquiry@gmail.com",
   hours: "9:00 AM – 8:00 PM",
 };
 

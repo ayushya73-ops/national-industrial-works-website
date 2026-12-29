@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import { ArrowLeft, Printer } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowLeft, Download } from "lucide-react";
 import { LogoMark } from "../components/Logo";
+import { BrochureForm, GateIntro, isBrochureUnlocked, downloadBrochure } from "../components/BrochureGate";
 import { COMPANY, SERVICES, INDUSTRIES, PROCESS, VALUES, CLIENTS, STATS } from "../data/content";
 
 const W = 794;
@@ -157,20 +158,32 @@ const ReachPage = () => (
 
 export default function Brochure() {
   const scale = useFitScale();
-  const [params] = useSearchParams();
+  const [unlocked, setUnlocked] = useState(isBrochureUnlocked());
   useEffect(() => {
     document.title = "Company Brochure | National Industrial Works";
-    if (params.get("print") !== "1") return undefined;
-    const t = setTimeout(() => window.print(), 900);
-    return () => clearTimeout(t);
-  }, [params]);
+  }, []);
+  if (!unlocked) {
+    return (
+      <div className="relative min-h-screen overflow-hidden bg-[#08090B]" data-testid="brochure-gate-page">
+        <img src="/img/hero.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-30 blur-md" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#08090B]/70 to-[#08090B]" />
+        <div className="relative mx-auto max-w-2xl px-5 py-10 sm:py-20">
+          <Link to="/" data-testid="brochure-back-link" className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-zinc-300 hover:text-white"><ArrowLeft size={14} /> Website</Link>
+          <div className="mt-8 border border-white/10 bg-[#14171E]/95 p-6 backdrop-blur-xl sm:p-10">
+            <GateIntro />
+            <div className="mt-8"><BrochureForm onDone={() => setUnlocked(true)} /></div>
+          </div>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="min-h-screen bg-[#1A1E26] pb-12" data-testid="brochure-page">
       <div className="no-print sticky top-0 z-20 flex items-center justify-between border-b border-white/10 bg-[#08090B]/90 px-4 py-3 backdrop-blur-xl sm:px-8">
         <Link to="/" data-testid="brochure-back-link" className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-zinc-300 hover:text-white"><ArrowLeft size={14} /> Website</Link>
-        <button onClick={() => window.print()} data-testid="download-brochure-pdf-button"
+        <button onClick={() => { if (!downloadBrochure()) window.print(); }} data-testid="download-brochure-pdf-button"
           className="inline-flex items-center gap-2 rounded-full bg-[#FF5C00] px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.15em] text-black">
-          <Printer size={14} /> Print / Save PDF
+          <Download size={14} /> Download PDF
         </button>
       </div>
       <div className="pt-8 print:pt-0">

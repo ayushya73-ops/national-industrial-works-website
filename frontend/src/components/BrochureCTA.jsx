@@ -1,10 +1,19 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Download } from "lucide-react";
 import { Reveal } from "./Reveal";
+import { BrochureGateDialog, isBrochureUnlocked, downloadBrochure } from "./BrochureGate";
 
-export const BrochureCTA = () => (
+export const BrochureCTA = () => {
+  const [open, setOpen] = useState(false);
+  const onDownload = () => {
+    if (isBrochureUnlocked() && downloadBrochure()) return;
+    setOpen(true);
+  };
+  return (
   <section data-testid="brochure-cta-section" className="relative overflow-hidden bg-[#FF5C00] text-black">
+    <BrochureGateDialog open={open} onOpenChange={setOpen} />
     <div className="mx-auto grid max-w-[1400px] items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:py-28">
       <Reveal>
         <div className="font-mono text-xs font-semibold uppercase tracking-[0.28em]">Company brochure</div>
@@ -14,9 +23,9 @@ export const BrochureCTA = () => (
           <Link to="/brochure" data-testid="open-brochure-button" className="inline-flex items-center gap-3 rounded-full bg-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-white transition-transform hover:-translate-y-0.5">
             Open brochure <ArrowUpRight size={16} />
           </Link>
-          <a href="/NIW-Company-Brochure.pdf" download data-testid="download-brochure-button" className="inline-flex items-center gap-3 rounded-full border border-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-black hover:text-white">
+          <button onClick={onDownload} data-testid="download-brochure-button" className="inline-flex items-center gap-3 rounded-full border border-black px-7 py-4 font-mono text-xs font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-black hover:text-white">
             Download PDF <Download size={16} />
-          </a>
+          </button>
         </div>
       </Reveal>
       <div className="relative flex h-[340px] items-center justify-center [perspective:1400px] sm:h-[420px]">
@@ -39,4 +48,5 @@ export const BrochureCTA = () => (
       </div>
     </div>
   </section>
-);
+  );
+};

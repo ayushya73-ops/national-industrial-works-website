@@ -28,6 +28,7 @@
 - 2026-12-29: Real office address (B-401 Sky City Arcade, Shela, Ahmedabad 380058) and mobiles (+91-9825170291 / +91-9898239345) added; email, hours, stats still placeholders
 
 ## Backlog
+- 2026-12-29: Email enquiry@niw.com added; hours & stats still placeholders
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries
 - P2: SEO setup, project detail pages

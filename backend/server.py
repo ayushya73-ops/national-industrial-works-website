@@ -26,6 +26,7 @@ client = AsyncIOMotorClient(os.environ['MONGO_URL'])
 db = client[os.environ['DB_NAME']]
 ADMIN_PASSCODE = os.environ['ADMIN_PASSCODE']
 OWNER_EMAIL = os.environ['OWNER_EMAIL']
+OWNER_BROCHURE_TOKEN = os.environ['OWNER_BROCHURE_TOKEN']
 BROCHURE_FILE = ROOT_DIR / "files" / "NIW-Company-Brochure.pdf"
 
 from emailer import EMAIL_FROM_NAME, send_email  # noqa: E402
@@ -173,6 +174,13 @@ async def download_brochure(token: str):
     doc = await db.brochure_requests.find_one({"token": token}, {"token_expires": 1})
     if not doc or doc["token_expires"] < datetime.now(timezone.utc).isoformat():
         raise HTTPException(403, "Please fill in the form to download the brochure")
+    return FileResponse(BROCHURE_FILE, media_type="application/pdf", filename="NIW-Company-Brochure.pdf")
+
+
+@api_router.get("/brochure/owner/{token}")
+async def owner_download_brochure(token: str):
+    if not secrets.compare_digest(token, OWNER_BROCHURE_TOKEN):
+        raise HTTPException(403, "Invalid link")
     return FileResponse(BROCHURE_FILE, media_type="application/pdf", filename="NIW-Company-Brochure.pdf")
 
 

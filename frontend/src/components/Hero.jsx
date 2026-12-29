@@ -94,7 +94,7 @@ export const Hero = () => (
         </h1>
         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.75 }}
           className="mt-8 max-w-xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-          National Industrial Works delivers hot & cold insulation, sound insulation, false ceiling, false flooring and epoxy coating — one dependable team from site survey to handover.
+          National Industrial Works delivers hot & cold insulation, sound insulation, ducting & duct insulation, false ceiling, false flooring and epoxy coating — one dependable team from site survey to handover.
         </motion.p>
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.9 }}
           className="mt-10 flex flex-wrap gap-4">

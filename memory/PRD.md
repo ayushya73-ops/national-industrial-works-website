@@ -20,7 +20,7 @@
 ## Implemented (2026-12-29)
 - Dark industrial design, SVG NIW logo + favicon, kinetic masked hero, 3D tilt/parallax hero image, marquee, About+values+stats, services bento, industries, process, brochure CTA, contact form, footer
 - Printable brochure page, admin enquiries inbox
-- 2026-12-29: "Trusted by" client section (15 clients + "many more") on website and brochure page 4 — typographic name tiles; real logo files pending from user
+- 2026-12-29: Client names verified online & corrected; 11 real logos saved locally (public/img/clients); text tiles for Zydus, Baxter, MSN, Resipol, Texworld (no clean logo file found); Antelopus Selan Energy + S.Mark Oil Field Engineering added; 6th service "Ducting & Duct Insulation" added (bento 7/5/5 + 4/4/4, brochure)
 
 ## Backlog
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares

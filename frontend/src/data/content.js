@@ -54,6 +54,15 @@ export const SERVICES = [
     desc: "Raised access flooring for server rooms, control rooms and offices, with room for cables below.",
     points: ["Server & control rooms", "Cable management", "Removable panels"],
   },
+  {
+    id: "ducting",
+    no: "06",
+    title: "Ducting & Duct Insulation",
+    tag: "HVAC",
+    img: "/img/ducting.jpg",
+    desc: "Supply and return air duct installation, with thermal and acoustic duct insulation that stops heat gain and condensation.",
+    points: ["Duct installation", "Duct insulation", "Cladding & finishing"],
+  },
 ];
 
 export const INDUSTRIES = [
@@ -83,25 +92,26 @@ export const STATS = [
   { value: "[XX]+", label: "Years of experience" },
   { value: "[XX]+", label: "Projects completed" },
   { value: "[XX]+", label: "Happy clients" },
-  { value: "5", label: "Core services" },
+  { value: "6", label: "Core services" },
 ];
 
 export const CLIENTS = [
-  "Zydus Cadila",
-  "Kamla Amrut",
-  "Indbest",
-  "Baxter Pharmaceuticals India Pvt Ltd",
-  "Intas Pharma",
-  "Vishal Fabrics",
-  "Mangal Textile",
-  "MSN Intermediates",
-  "Maheshraj Chemicals",
-  "Jay Chemical",
-  "Tex Fashion World",
-  "Hexabiochem",
-  "Kitten Oncology",
-  "Smark",
-  "Resipol Adhesives",
+  { name: "Zydus Lifesciences Ltd.", short: "Zydus", note: "formerly Zydus Cadila" },
+  { name: "Intas Pharmaceuticals Ltd.", short: "Intas", logo: "intas.png" },
+  { name: "Baxter Pharmaceuticals India Pvt. Ltd.", short: "Baxter" },
+  { name: "Kamla Amrut Pharmaceuticals LLP", short: "Kamla Amrut", note: "Kaplife", logo: "kaplife.png" },
+  { name: "INDBEST Healthcare Pvt. Ltd.", short: "INDBEST", logo: "indbest.png" },
+  { name: "Kitten Oncology", short: "Kitten Oncology", logo: "kitten.png" },
+  { name: "Antelopus Selan Energy Ltd.", short: "Antelopus Selan", logo: "antelopus.png" },
+  { name: "S.Mark Engineering (I) Pvt. Ltd.", short: "S.Mark", note: "& S.Mark Oil Field Engineering", logo: "smark.png" },
+  { name: "Jay Chemical Industries Pvt. Ltd.", short: "Jay Chemical", logo: "jay.png" },
+  { name: "MaheshRaj Chemicals Pvt. Ltd.", short: "MaheshRaj", logo: "maheshraj.png" },
+  { name: "MSN Intermediates Pvt. Ltd.", short: "MSN Intermediates" },
+  { name: "Hexa Biochem", short: "Hexa Biochem", note: "Chiripal Group", logo: "hexa.png" },
+  { name: "Resipol Adhesives Pvt. Ltd.", short: "Resipol" },
+  { name: "Vishal Fabrics Ltd.", short: "Vishal Fabrics", logo: "vishal.png" },
+  { name: "Mangal Textile Mills (India) Pvt. Ltd.", short: "Mangal Textile", note: "Sekhani Group", logo: "sekhani.png" },
+  { name: "Texworld Fashions Pvt. Ltd.", short: "Texworld Fashions", note: "Sekhani Group" },
 ];
 
 export const MARQUEE = [
@@ -111,4 +121,5 @@ export const MARQUEE = [
   "False Ceiling",
   "False Flooring",
   "Epoxy Coating",
+  "Ducting & Duct Insulation",
 ];

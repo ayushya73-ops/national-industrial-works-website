@@ -2,18 +2,28 @@ import { motion } from "framer-motion";
 import { Reveal, Eyebrow } from "./Reveal";
 import { CLIENTS } from "../data/content";
 
-const Tile = ({ name, i }) => (
+const Tile = ({ c, i }) => (
   <motion.div
     data-testid={`client-tile-${i}`}
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.15 }}
     transition={{ duration: 0.6, delay: (i % 4) * 0.06, ease: [0.22, 1, 0.36, 1] }}
-    className="group relative flex min-h-[130px] flex-col justify-between overflow-hidden bg-[#08090B] p-5 transition-colors duration-500 hover:bg-[#14171E] sm:min-h-[160px] sm:p-7"
+    className="group relative flex min-h-[170px] flex-col bg-[#F4F5F7] p-4 text-[#08090B] transition-colors duration-500 hover:bg-white sm:min-h-[200px] sm:p-6"
   >
-    <span className="absolute inset-x-0 bottom-0 h-[2px] origin-left scale-x-0 bg-[#FF5C00] transition-transform duration-500 group-hover:scale-x-100" />
-    <span className="font-mono text-[11px] text-zinc-500 transition-colors group-hover:text-[#FF5C00]">{String(i + 1).padStart(2, "0")}</span>
-    <span className="font-display text-xl font-bold uppercase leading-[1.05] tracking-tight text-zinc-200 transition-colors group-hover:text-white sm:text-3xl">{name}</span>
+    <span className="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-[#FF5C00] transition-transform duration-500 group-hover:scale-x-100" />
+    <div className="flex flex-1 items-center justify-center">
+      {c.logo ? (
+        <img src={`/img/clients/${c.logo}`} alt={c.name} loading="lazy"
+          className="max-h-16 max-w-[85%] object-contain grayscale transition-[filter,transform] duration-500 group-hover:scale-105 group-hover:grayscale-0 sm:max-h-20" />
+      ) : (
+        <span className="text-center font-display text-2xl font-black uppercase leading-none tracking-tight sm:text-3xl">{c.short}</span>
+      )}
+    </div>
+    <div className="mt-3 border-t border-black/10 pt-3">
+      <div className="text-[12px] font-semibold leading-tight text-zinc-800">{c.name}</div>
+      {c.note && <div className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-zinc-500">{c.note}</div>}
+    </div>
   </motion.div>
 );
 
@@ -27,15 +37,15 @@ export const Clients = () => (
         </h2>
       </Reveal>
       <Reveal delay={0.1}>
-        <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">Pharma, chemical and textile manufacturers trust National Industrial Works with their plants.</p>
+        <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">Pharma, chemical, energy and textile manufacturers trust National Industrial Works with their plants.</p>
       </Reveal>
     </div>
-    <div className="mt-14 grid grid-cols-2 gap-px border border-white/10 bg-white/10 md:grid-cols-4">
-      {CLIENTS.map((c, i) => <Tile key={c} name={c} i={i} />)}
-      <div data-testid="client-tile-more" className="flex min-h-[130px] flex-col justify-between bg-[#FF5C00] p-5 text-black sm:min-h-[160px] sm:p-7">
-        <span className="font-mono text-[11px]">+</span>
-        <span className="font-display text-xl font-black uppercase leading-[1.05] sm:text-3xl">And many more</span>
-      </div>
+    <div className="mt-14 grid grid-cols-2 gap-px border border-white/10 bg-black/10 md:grid-cols-4">
+      {CLIENTS.map((c, i) => <Tile key={c.name} c={c} i={i} />)}
+    </div>
+    <div data-testid="client-tile-more" className="flex items-center justify-between bg-[#FF5C00] px-6 py-5 text-black">
+      <span className="font-display text-2xl font-black uppercase sm:text-3xl">And many more</span>
+      <span className="font-mono text-xs uppercase tracking-[0.2em]">{CLIENTS.length}+ industrial clients</span>
     </div>
   </section>
 );

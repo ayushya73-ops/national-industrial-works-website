@@ -7,8 +7,9 @@ const SPANS = [
   "md:col-span-7 md:row-span-2",
   "md:col-span-5",
   "md:col-span-5",
-  "md:col-span-6",
-  "md:col-span-6",
+  "md:col-span-4",
+  "md:col-span-4",
+  "md:col-span-4",
 ];
 
 const Card = ({ s, span, big }) => (
@@ -53,11 +54,11 @@ export const Services = () => (
         <Reveal>
           <Eyebrow>02 — What we do</Eyebrow>
           <h2 className="mt-6 font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-7xl">
-            Five services.<br /><span className="text-outline">One site team.</span>
+            Six services.<br /><span className="text-outline">One site team.</span>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
-          <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">From the pipe rack to the ceiling grid to the floor you walk on — we handle the full envelope.</p>
+          <p className="max-w-sm text-sm leading-relaxed text-zinc-400 sm:text-base">From the pipe rack and air ducts to the ceiling grid and the floor you walk on — we handle the full envelope.</p>
         </Reveal>
       </div>
       <div className="mt-14 grid grid-cols-1 gap-4 md:auto-rows-[340px] md:grid-cols-12">

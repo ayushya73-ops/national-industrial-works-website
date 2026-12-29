@@ -62,7 +62,7 @@ const Cover = () => (
 const AboutPage = () => (
   <div className="flex h-full flex-col p-14">
     <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">01 — About us</div>
-    <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">One contractor.<br />Five specialities.</h2>
+    <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">One contractor.<br />Six specialities.</h2>
     <p className="mt-6 text-[15px] leading-relaxed text-zinc-700">
       National Industrial Works is an insulation and industrial finishing contractor. We protect pipelines and equipment from heat loss and condensation, control noise, and build ceilings, raised floors and epoxy surfaces that look sharp and last — for plants, warehouses, offices and commercial spaces.
     </p>
@@ -86,10 +86,10 @@ const ServicesPage = () => (
   <div className="flex h-full flex-col p-14">
     <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">02 — Our services</div>
     <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">What we do</h2>
-    <div className="mt-8 space-y-4">
+    <div className="mt-6 space-y-3">
       {SERVICES.map((s) => (
-        <div key={s.id} className="flex h-[150px] gap-5 border border-white/10 bg-[#14171E]">
-          <img src={s.img} alt="" className="h-full w-[200px] shrink-0 object-cover" />
+        <div key={s.id} className="flex h-[128px] gap-5 border border-white/10 bg-[#14171E]">
+          <img src={s.img} alt="" className="h-full w-[180px] shrink-0 object-cover" />
           <div className="py-4 pr-5">
             <div className="flex items-baseline gap-3">
               <span className="font-mono text-xs text-[#FF5C00]">{s.no}</span>
@@ -124,14 +124,17 @@ const ReachPage = () => (
         </div>
       ))}
     </div>
-    <div className="mt-10 border-t border-black/15 pt-6" data-testid="brochure-clients">
+    <div className="mt-6 border-t border-black/15 pt-5" data-testid="brochure-clients">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Trusted by</div>
-      <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1.5 font-display text-[17px] font-bold uppercase leading-tight">
+      <div className="mt-3 grid grid-cols-8 gap-1.5">
         {CLIENTS.map((c) => (
-          <span key={c} className="flex items-center gap-3">{c}<span className="text-[#FF5C00]">/</span></span>
+          <div key={c.name} className="flex h-[46px] items-center justify-center border border-black/10 bg-white px-1.5">
+            {c.logo ? <img src={`/img/clients/${c.logo}`} alt={c.name} className="max-h-[30px] max-w-full object-contain" />
+              : <span className="text-center font-display text-[11px] font-black uppercase leading-none">{c.short}</span>}
+          </div>
         ))}
-        <span className="text-[#FF5C00]">& many more</span>
       </div>
+      <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-[#FF5C00]">& many more</div>
     </div>
     <div className="mt-auto bg-[#08090B] p-10 text-white">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">04 — Get in touch</div>

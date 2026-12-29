@@ -7,6 +7,7 @@ export const COMPANY = {
   email: "niw.enquiry@gmail.com",
   hours: "9:00 AM – 8:00 PM",
   est: "1996",
+  mapsUrl: "https://maps.google.com/?q=Sky+City+Arcade,+Club+O7+Road,+Shela,+Ahmedabad+380058",
   history: "National Industrial Works was established in 1996. Over nearly three decades since then, we have built a well-experienced team of supervisors and skilled workers. We always try to anticipate problems and avoid setting up situations that could lead to complaints. Our clear vision is to provide customised services based on the exact need of every customer.",
 };
 

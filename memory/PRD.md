@@ -37,6 +37,7 @@
 - 2026-12-29: Stats 60+ projects, 90+ clients (website About, client grid tile, brochure cover stats row + PDF regenerated). No placeholders left except visiting-card name/designation.
 - 2026-12-29: Vector logo PDF /logo/NIW-Logo.pdf (3 pages: white, dark, icon) via /app/scripts/make_logo_pdf.py
 - 2026-12-29: Testimonials section (6 SAMPLE quotes, anonymous roles/industries, no real names or client companies) after Clients; data in content.js TESTIMONIALS
+- 2026-12-29: Footer "Find our office" Google Maps QR (/img/office-location-qr.png, decoded & verified) + clickable link; COMPANY.mapsUrl
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries
 - P2: SEO setup, project detail pages

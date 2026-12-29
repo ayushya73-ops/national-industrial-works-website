@@ -5,7 +5,7 @@ export const COMPANY = {
   address: "B-401, Sky City Arcade, Near Jain Derasar, Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058",
   phone: "+91-9825170291 / +91-9898239345",
   email: "enquiry@niw.com",
-  hours: "[Working hours — to be shared]",
+  hours: "9:00 AM – 8:00 PM",
 };
 
 export const SERVICES = [

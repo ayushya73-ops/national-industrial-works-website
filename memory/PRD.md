@@ -29,6 +29,7 @@
 
 ## Backlog
 - 2026-12-29: Email enquiry@niw.com added; hours & stats still placeholders
+- 2026-12-29: Working hours 9:00 AM – 8:00 PM added; only stats numbers remain placeholders
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries
 - P2: SEO setup, project detail pages

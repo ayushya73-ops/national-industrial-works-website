@@ -1,0 +1,298 @@
+{
+  "project_name": "National Industrial Works - Digital Company Profile & Executive Brochure",
+  "archetype": "The Performance Pro meets High-End Industrial Precision",
+  "theme": "dark_primary_with_high_contrast_precision",
+  "tagline": "Engineered Thermal, Acoustic & Architectural Surface Infrastructure",
+  "typography": {
+    "heading_font": "Barlow Condensed, 'Chivo', sans-serif",
+    "subheading_font": "Barlow, 'Cabinet Grotesk', sans-serif",
+    "body_font": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "mono_font": "JetBrains Mono, Menlo, monospace",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[0.95]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase tracking-tight",
+      "subsection_h3": "text-xl sm:text-2xl font-bold tracking-tight",
+      "widget_h4": "text-lg sm:text-xl font-semibold",
+      "eyebrow_label": "text-xs font-mono uppercase tracking-[0.25em] text-amber-500 font-semibold",
+      "body": "text-sm sm:text-base leading-relaxed text-zinc-300",
+      "caption": "text-xs text-zinc-400"
+    }
+  },
+  "colors": {
+    "background_deep": "#08090B",
+    "background_surface": "#0F1115",
+    "background_card": "#14171E",
+    "background_card_elevated": "#1A1E26",
+    "accent_primary": "#FF5C00",
+    "accent_primary_hover": "#FF7A29",
+    "accent_secondary": "#E5A93C",
+    "cyan_cold_accent": "#00D2FF",
+    "text_primary": "#F4F5F7",
+    "text_muted": "#8F96A3",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_highlight": "rgba(255, 92, 0, 0.35)",
+    "grid_line": "rgba(255, 255, 255, 0.04)"
+  },
+  "image_urls": {
+    "hero_pipeline": {
+      "url": "https://images.unsplash.com/photo-1542274368-443d694d79aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwaW5zdWxhdGlvbiUyMHBpcGVzfGVufDB8fHx8MTc5ODUyOTM5M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Industrial insulated process pipeline and duct infrastructure at scale",
+      "category": "hero_background_and_engineering",
+      "usage": "Hero right showcase / parallax layer and background ambient framing"
+    },
+    "service_hot_cold_insulation": {
+      "url": "https://images.unsplash.com/photo-1620203853151-496c7228306c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwaW5zdWxhdGlvbiUyMHBpcGVzfGVufDB8fHx8MTc5ODUyOTM5M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Hot and cold insulation valve station and clad pipe arrays",
+      "category": "service_bento_item_1",
+      "usage": "Hot & Cold Thermal Insulation bento card spotlight frame"
+    },
+    "service_sound_acoustic_insulation": {
+      "url": "https://images.pexels.com/photos/36983669/pexels-photo-36983669.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Sound attenuation acoustic cladding and vertical industrial piping",
+      "category": "service_bento_item_2",
+      "usage": "Sound & Acoustic Insulation engineering card with decibel reduction metric"
+    },
+    "service_epoxy_coating": {
+      "url": "https://images.unsplash.com/photo-1772300704502-410f0fbd43bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxlcG94eSUyMGZsb29yaW5nJTIwd2FyZWhvdXNlfGVufDB8fHx8MTc5ODUyOTM5M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "High-gloss seamless anti-static industrial epoxy floor installation",
+      "category": "service_bento_item_3",
+      "usage": "Epoxy Coating & Chemical Resistant Screed service showcase"
+    },
+    "service_false_ceiling": {
+      "url": "https://images.pexels.com/photos/11605718/pexels-photo-11605718.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Engineered industrial false ceiling grid with recessed lighting and acoustic insulation",
+      "category": "service_bento_item_4",
+      "usage": "Acoustic & Modular False Ceiling systems"
+    },
+    "service_false_flooring": {
+      "url": "https://images.pexels.com/photos/36230779/pexels-photo-36230779.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Raised access false flooring for industrial control rooms and cleanrooms",
+      "category": "service_bento_item_5",
+      "usage": "Raised Access False Flooring & Server/Cleanroom underfloor cable plenum card"
+    },
+    "team_and_workforce": {
+      "url": "https://images.unsplash.com/photo-1772299121503-cd62a57e3a26?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxlcG94eSUyMGZsb29yaW5nJTIwd2FyZWhvdXNlfGVufDB8fHx8MTc5ODUyOTM5M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "National Industrial Works site engineers inspecting completed warehouse facility",
+      "category": "execution_process_and_team",
+      "usage": "Quality assurance and site safety section"
+    }
+  },
+  "brand_identity": {
+    "name": "National Industrial Works",
+    "short_code": "NIW",
+    "logo_concept": "Geometric industrial polygon composed of dual interlocking chevron calipers representing thermal containment, structural precision, and turnkey contracting.",
+    "logo_svg": "<svg width='36' height='36' viewBox='0 0 36 36' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M6 6H18V12H12V24H6V6Z' fill='#FF5C00'/><path d='M18 12H30V18H24V30H18V12Z' fill='#E5A93C'/><path d='M12 24H24V30H12V24Z' fill='#00D2FF'/></svg>",
+    "favicon_svg": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><rect width='36' height='36' rx='8' fill='%2308090B'/><path d='M8 8H18V13H13V23H8V8Z' fill='%23FF5C00'/><path d='M18 13H28V18H23V28H18V13Z' fill='%23E5A93C'/></svg>",
+    "contact_placeholders": {
+      "corporate_office": "Plot No. 48, Phase-II, GIDC Industrial Estate, Vatva / Sanand Industrial Belt, Gujarat, India",
+      "regional_hub": "Branch Support Hub: Mumbai - Pune Industrial Corridor & Dahej Petrochem Zone",
+      "mobile_primary": "+91 98XXX XXXXX / +91 97XXX XXXXX (Direct Technical Inquiry)",
+      "email_sales": "contact@nationalindustrialworks.com / sales@nationalindustrialworks.com",
+      "operating_hours": "Monday - Saturday: 08:30 AM - 07:30 PM IST",
+      "status_note": "Official registered address & direct phone lines will be updated upon final verification"
+    }
+  },
+  "layout_architecture": {
+    "header_nav": {
+      "type": "Fixed Glassmorphic Crystal Bar",
+      "container": "fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-[#08090B]/85 border-b border-white/10 px-4 sm:px-8 py-3",
+      "elements": [
+        {"label": "Overview", "href": "#overview", "test_id": "nav-overview-link"},
+        {"label": "Services", "href": "#services", "test_id": "nav-services-link"},
+        {"label": "Industries", "href": "#industries", "test_id": "nav-industries-link"},
+        {"label": "Engineering Process", "href": "#process", "test_id": "nav-process-link"},
+        {"label": "Projects & Stats", "href": "#projects", "test_id": "nav-projects-link"},
+        {"label": "Brochure Spec", "href": "#brochure", "test_id": "nav-brochure-link"},
+        {"label": "Contact", "href": "#contact", "test_id": "nav-contact-link"}
+      ],
+      "cta": {
+        "text": "Request Site Audit",
+        "href": "#contact",
+        "test_id": "nav-cta-button"
+      }
+    },
+    "hero_section": {
+      "layout": "Asymmetric kinetic split (Tetris Mode: 7 cols kinetic narrative + 5 cols spotlight frame + floating tech spec pills)",
+      "headline_line_1": "National Industrial Works",
+      "headline_line_2": "Thermal, Acoustic & Cleanroom Cladding",
+      "kicker": "ENGINEERED CONTRACTING EXCELLENCE • GUJARAT & PAN-INDIA",
+      "interactive_elements": [
+        "Interactive Thermal/Acoustic visual toggle in hero card",
+        "Digital Brochure Quick Download (interactive modal with spec preview)",
+        "Call for Site Survey CTA with instant form anchor",
+        "Live Operational Status Pill: 'Ready for Turnkey Deployments across India'"
+      ]
+    },
+    "editorial_marquee": {
+      "library": "react-fast-marquee",
+      "style": "Low-speed luxury engineering tape with amber/mono separators",
+      "items": [
+        "HOT & COLD PIPE CLADDING (-196°C TO +650°C)",
+        "PIR / PUF / ROCKWOOL / CERAMIC FIBER SPECIFICATION",
+        "DECIBEL-RATED ACOUSTIC ENCLOSURES (STC 45+)",
+        "ANTISTATIC & FOOD-GRADE EPOXY FLOORING",
+        "SEISMIC SUSPENSION FALSE CEILINGS",
+        "HEAVY-LOAD ACCESS FALSE FLOORING FOR SERVER ROOMS",
+        "ZERO-HEAT-LOSS INDUSTRIAL CERTIFIED FABRICATION"
+      ]
+    },
+    "services_bento": {
+      "layout": "Tetris Bento Grid (Mode A) with 5 distinct core services",
+      "services": [
+        {
+          "id": "hot-cold-insulation",
+          "title": "Hot & Cold Thermal Insulation",
+          "badge": "Core Capability",
+          "span": "col-span-1 md:col-span-8 row-span-2",
+          "description": "Engineered thermal barrier cladding for boilers, steam lines, cryogenic tanks, chilled water loops, and chemical reactors. Minimizing heat dissipation and vapor penetration with PUF, PIR, Rockwool, and Aluminum / SS jackets.",
+          "specs": ["Thermal Range: -196°C to +650°C", "Aluminium 20-26 SWG / SS304 Cladding", "Zero Condensation Vapor Barrier", "Energy Loss Reduction up to 92%"],
+          "image_key": "service_hot_cold_insulation"
+        },
+        {
+          "id": "sound-insulation",
+          "title": "Acoustic & Sound Insulation",
+          "badge": "Decibel Attenuation",
+          "span": "col-span-1 md:col-span-4 row-span-1",
+          "description": "Comprehensive sound damping enclosures, silencers, turbine acoustic barriers, and plant boundary noise controls conforming to OSHA & CPCB norms.",
+          "specs": ["Acoustic Rating: STC 42-55 dB", "Rockwool 48-96 kg/m³ Core", "Perforated Sheet Facing"],
+          "image_key": "service_sound_acoustic_insulation"
+        },
+        {
+          "id": "epoxy-coating",
+          "title": "Epoxy & Polyurethane Coating",
+          "badge": "Industrial Surface Guard",
+          "span": "col-span-1 md:col-span-4 row-span-2",
+          "description": "Self-leveling heavy-duty epoxy, chemical-resistant ESD anti-static flooring, and hygienic food-grade coats engineered for shop floors, cleanrooms, and chemical warehouses.",
+          "specs": ["Thickness: 1.0mm to 5.0mm", "High Abrasion & Chemical Resistance", "Anti-microbial & Seamless", "Compressive Strength > 70 N/mm²"],
+          "image_key": "service_epoxy_coating"
+        },
+        {
+          "id": "false-ceiling",
+          "title": "Modular & Acoustic False Ceiling",
+          "badge": "Cleanroom & Interior",
+          "span": "col-span-1 md:col-span-4 row-span-1",
+          "description": "Industrial modular gypsum, mineral fiber acoustic tiles, aluminum baffle, and cleanroom walkable ceiling grids designed for HVAC duct concealing and thermal containment.",
+          "specs": ["T-Grid & Clip-In Metal Systems", "Fire Rated Class 1 / Class A", "Integrated Cleanroom HEPA Cutouts"],
+          "image_key": "service_false_ceiling"
+        },
+        {
+          "id": "false-flooring",
+          "title": "Raised Access False Flooring",
+          "badge": "Sub-floor Infrastructure",
+          "span": "col-span-1 md:col-span-4 row-span-1",
+          "description": "Cementitious steel access floor panels with conductive vinyl/HPL finish for server data centers, instrumentation control rooms, UPS zones, and telecom exchanges.",
+          "specs": ["Concentrated Load: 360 kg to 680 kg", "Pedestal Height: 100mm to 1200mm", "Underfloor Plenum Cold-Aisle Ready"],
+          "image_key": "service_false_flooring"
+        }
+      ]
+    },
+    "interactive_brochure_viewer": {
+      "feature": "Digital Executive Technical Brochure Modal & Download System",
+      "description": "Users can view the high-finish multi-page digital brochure directly in the app with interactive tab switching (Overview, Tech Specs, Thermal Coefficients, QA Checklists), and trigger an instant PDF generation/print brochure preview.",
+      "test_ids": {
+        "open_modal_btn": "open-brochure-modal-button",
+        "download_pdf_btn": "download-brochure-pdf-button",
+        "close_modal_btn": "close-brochure-modal-button"
+      }
+    },
+    "stats_section": {
+      "metrics": [
+        {"value": "180+", "label": "Industrial Turnkey Projects", "sub": "Refineries, Pharma & Heavy Mfg"},
+        {"value": "99.2%", "label": "On-Time Completion Rate", "sub": "Strict Shutdown Deadline Compliance"},
+        {"value": "45+", "label": "Long-Term Enterprise Clients", "sub": "Repeat Contracts across Gujarat & Pan-India"},
+        {"value": "100%", "label": "Site Safety & QA Adherence", "sub": "Certified Scaffolding & Hot Work Audited"}
+      ]
+    },
+    "industries_section": {
+      "title": "Critical Industries We Fortify",
+      "industries": [
+        {"name": "Chemical & Petrochemical", "icon": "Flame", "highlight": "High temp steam pipelines & reactor jacket insulation"},
+        {"name": "Pharmaceuticals & Cleanrooms", "icon": "ShieldCheck", "highlight": "Hygienic epoxy screed & walkable false ceiling panels"},
+        {"name": "Food & Beverage Processing", "icon": "Layers", "highlight": "Chilled ammonia loops & moisture-impervious cold cladding"},
+        {"name": "Power Generation & Boilers", "icon": "Zap", "highlight": "Turbine sound attenuation & superheated pipe insulation"},
+        {"name": "Data Centers & Control Rooms", "icon": "Server", "highlight": "Antistatic raised false flooring & plenum air management"},
+        {"name": "Textile & Engineering Plants", "icon": "Wrench", "highlight": "Duct thermal wrap & vibration/acoustic damping enclosures"}
+      ]
+    },
+    "execution_process": {
+      "steps": [
+        {"step": "01", "name": "Thermal Audit & Site Survey", "desc": "Laser thermography scan and sub-surface moisture measurement to calculate required insulation delta."},
+        {"step": "02", "name": "Material Engineering & Sourcing", "desc": "Selection of certified Rockwool, closed-cell PIR, moisture barrier mastics, and heavy gauge cladding."},
+        {"step": "03", "name": "Precision Pre-Fabrication", "desc": "Workshop machine-rolled aluminum jackets, elbow gores, and valve boxes for airtight seal."},
+        {"step": "04", "name": "Site Installation & Rigging", "desc": "Trained scaffolding crew deploying under strict industrial safety SOPs with zero shutdown disruption."},
+        {"step": "05", "name": "Quality Audit & Commissioning", "desc": "Final thermographic heat loss inspection, acoustic decibel meter verification, and handover certification."}
+      ]
+    },
+    "contact_form": {
+      "backend_endpoint": "/api/inquiries",
+      "fields": [
+        {"name": "full_name", "type": "text", "required": true, "test_id": "contact-input-name"},
+        {"name": "company_name", "type": "text", "required": true, "test_id": "contact-input-company"},
+        {"name": "email", "type": "email", "required": true, "test_id": "contact-input-email"},
+        {"name": "phone", "type": "tel", "required": true, "test_id": "contact-input-phone"},
+        {"name": "service_interest", "type": "select", "options": ["Hot & Cold Insulation", "Sound & Acoustic Insulation", "Epoxy Coating", "False Ceiling", "False Flooring", "Integrated Turnkey Package"], "required": true, "test_id": "contact-select-service"},
+        {"name": "facility_location", "type": "text", "required": false, "test_id": "contact-input-location"},
+        {"name": "message", "type": "textarea", "required": true, "test_id": "contact-input-message"}
+      ],
+      "submit_button": {
+        "text": "Submit Technical Inquiry & Site Request",
+        "test_id": "contact-submit-button"
+      }
+    }
+  },
+  "motion_and_interactions": {
+    "smooth_scroll": "Lenis momentum scroll initialized with gentle lerp (0.08)",
+    "framer_motion_rules": [
+      "Hero titles reveal with stagger Children and translateY 24px -> 0px mask reveal",
+      "Bento cards elevate slightly (-4px) on hover with amber border highlight glow",
+      "Interactive comparison slider for 'Thermal Loss: Before vs After NIW Cladding'",
+      "Interactive digital brochure flip/tab viewer with live preview of company specs",
+      "Reduced motion media query check enabled across all framer-motion components"
+    ]
+  },
+  "testing_attributes": {
+    "convention": "kebab-case data-testid for all interactables and essential data blocks",
+    "critical_test_ids": [
+      "site-header",
+      "nav-overview-link",
+      "nav-services-link",
+      "nav-industries-link",
+      "nav-process-link",
+      "nav-projects-link",
+      "nav-brochure-link",
+      "nav-contact-link",
+      "nav-cta-button",
+      "hero-headline",
+      "hero-download-brochure-btn",
+      "hero-site-audit-btn",
+      "service-card-hot-cold-insulation",
+      "service-card-sound-insulation",
+      "service-card-epoxy-coating",
+      "service-card-false-ceiling",
+      "service-card-false-flooring",
+      "thermal-calc-toggle",
+      "open-brochure-modal-button",
+      "brochure-modal-container",
+      "close-brochure-modal-button",
+      "download-brochure-pdf-button",
+      "contact-form-container",
+      "contact-input-name",
+      "contact-input-company",
+      "contact-input-email",
+      "contact-input-phone",
+      "contact-select-service",
+      "contact-input-message",
+      "contact-submit-button",
+      "contact-success-alert",
+      "footer-container"
+    ]
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "anti_ai_slop": "Do not build a generic template with centered headings and bland gray cards. Use deep obsidian (#08090B) backdrop with technical grid wireframes, rich burnt-orange (#FF5C00) and brass accents (#E5A93C), high-contrast mono labels, and real photography with subtle dark vignetting.",
+    "typography": "Use Google Fonts Barlow Condensed for titles (bold, industrial, commanding) and JetBrains Mono for metrics and overlines. Keep body text highly legible in Inter with generous line-height.",
+    "component_reuse": "Use shadcn/ui Dialog, Select, Accordion, and Sonner toast. Keep custom HTML/Tailwind for the high-impact marketing bento and hero sections.",
+    "brochure_feature": "The client specifically emphasized an 'extraordinary brochure from marketing point of view'. Ensure the digital brochure modal has printable layout styling or direct printable executive sheet with company credentials, service specs, QA tables, and inquiry forms.",
+    "smooth_feel": "Initialize Lenis in App.js or main layout for silky momentum scrolling that matches Awwwards SOTD industrial websites."
+  }
+}

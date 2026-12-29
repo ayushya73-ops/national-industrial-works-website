@@ -112,7 +112,7 @@ export const CLIENTS = [
   { name: "Resipol Adhesives Pvt. Ltd.", short: "Resipol" },
   { name: "Vishal Fabrics Ltd.", short: "Vishal Fabrics", logo: "vishal.png" },
   { name: "Mangal Textile Mills (India) Pvt. Ltd.", short: "Mangal Textile", note: "Sekhani Group", logo: "sekhani.png" },
-  { name: "Texworld Fashions Pvt. Ltd.", short: "Texworld Fashions", note: "Sekhani Group" },
+  { name: "Sayaji Industries Ltd.", short: "Sayaji", note: "Maize Products", logo: "sayaji.svg" },
 ];
 
 export const MARQUEE = [

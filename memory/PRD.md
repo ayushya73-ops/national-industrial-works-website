@@ -20,6 +20,7 @@
 ## Implemented (2026-12-29)
 - Dark industrial design, SVG NIW logo + favicon, kinetic masked hero, 3D tilt/parallax hero image, marquee, About+values+stats, services bento, industries, process, brochure CTA, contact form, footer
 - Printable brochure page, admin enquiries inbox
+- 2026-12-29: "Trusted by" client section (15 clients + "many more") on website and brochure page 4 — typographic name tiles; real logo files pending from user
 
 ## Backlog
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares

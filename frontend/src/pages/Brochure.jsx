@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, Printer } from "lucide-react";
 import { LogoMark } from "../components/Logo";
-import { COMPANY, SERVICES, INDUSTRIES, PROCESS, VALUES } from "../data/content";
+import { COMPANY, SERVICES, INDUSTRIES, PROCESS, VALUES, CLIENTS } from "../data/content";
 
 const W = 794;
 const H = 1123;
@@ -123,6 +123,15 @@ const ReachPage = () => (
           <p className="mt-1 text-[12px] leading-snug text-zinc-700">{p.desc}</p>
         </div>
       ))}
+    </div>
+    <div className="mt-10 border-t border-black/15 pt-6" data-testid="brochure-clients">
+      <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Trusted by</div>
+      <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1.5 font-display text-[17px] font-bold uppercase leading-tight">
+        {CLIENTS.map((c) => (
+          <span key={c} className="flex items-center gap-3">{c}<span className="text-[#FF5C00]">/</span></span>
+        ))}
+        <span className="text-[#FF5C00]">& many more</span>
+      </div>
     </div>
     <div className="mt-auto bg-[#08090B] p-10 text-white">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">04 — Get in touch</div>

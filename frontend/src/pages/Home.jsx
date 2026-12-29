@@ -5,6 +5,7 @@ import { Hero } from "../components/Hero";
 import { EditorialMarquee } from "../components/EditorialMarquee";
 import { About } from "../components/About";
 import { Services } from "../components/Services";
+import { Clients } from "../components/Clients";
 import { Industries } from "../components/Industries";
 import { Process } from "../components/Process";
 import { BrochureCTA } from "../components/BrochureCTA";
@@ -27,6 +28,7 @@ export default function Home() {
       <EditorialMarquee />
       <About />
       <Services />
+      <Clients />
       <Industries />
       <Process />
       <BrochureCTA />

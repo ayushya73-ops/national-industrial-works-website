@@ -86,6 +86,24 @@ export const STATS = [
   { value: "5", label: "Core services" },
 ];
 
+export const CLIENTS = [
+  "Zydus Cadila",
+  "Kamla Amrut",
+  "Indbest",
+  "Baxter Pharmaceuticals India Pvt Ltd",
+  "Intas Pharma",
+  "Vishal Fabrics",
+  "Mangal Textile",
+  "MSN Intermediates",
+  "Maheshraj Chemicals",
+  "Jay Chemical",
+  "Tex Fashion World",
+  "Hexabiochem",
+  "Kitten Oncology",
+  "Smark",
+  "Resipol Adhesives",
+];
+
 export const MARQUEE = [
   "Hot Insulation",
   "Cold Insulation",

@@ -7,6 +7,7 @@ import { scrollToId } from "./Reveal";
 const NAV = [
   ["about", "About"],
   ["services", "Services"],
+  ["clients", "Clients"],
   ["industries", "Industries"],
   ["process", "Process"],
   ["contact", "Contact"],

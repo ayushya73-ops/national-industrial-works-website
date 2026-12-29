@@ -1,7 +1,7 @@
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor
-from brand_pdf import INK, HOT, GREY, LIGHT, ADDRESS, PHONE, EMAIL, HOURS, SERVICES, logo, heat_bar, spaced
+from brand_pdf import INK, HOT, GREY, LIGHT, ADDRESS, PHONE, EMAIL, HOURS, SERVICES, WEBSITE, logo, heat_bar, spaced
 
 W, H = A4
 M = 42
@@ -19,13 +19,15 @@ c.setFont("BCX", 26)
 c.setFillColor(INK)
 c.drawString(M + 58, top - 22, "NATIONAL INDUSTRIAL")
 spaced(c, "BS", 9.5, M + 59, top - 40, "WORKS", 4.2, HOT)
+spaced(c, "BS", 6.5, M + 118, top - 39.5, "·  EST. 1996  ·  INSULATION & INDUSTRIAL FINISHING CONTRACTORS", 1.1, GREY)
 
 rx = W - M
-spaced(c, "BS", 7, rx, top - 8, "INSULATION & INDUSTRIAL FINISHING CONTRACTORS  ·  EST. 1996", 1.4, GREY, right=True)
 c.setFont("BM", 9.5)
 c.setFillColor(INK)
-c.drawRightString(rx, top - 24, PHONE)
-c.drawRightString(rx, top - 37, EMAIL)
+c.drawRightString(rx, top - 21, PHONE)
+c.drawRightString(rx, top - 33, EMAIL)
+c.setFillColor(HOT)
+c.drawRightString(rx, top - 45, WEBSITE)
 
 heat_bar(c, M, top - 60, W - 2 * M, 2.4)
 sy = top - 76

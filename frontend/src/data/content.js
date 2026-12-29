@@ -5,6 +5,7 @@ export const COMPANY = {
   address: "B-401, Sky City Arcade, Near Jain Derasar, Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058",
   phone: "+91-9825170291 / +91-9898239345",
   email: "niw.enquiry@gmail.com",
+  website: "www.niw-insulation.com",
   hours: "9:00 AM – 8:00 PM",
   est: "1996",
   mapsUrl: "https://maps.google.com/?q=Sky+City+Arcade,+Club+O7+Road,+Shela,+Ahmedabad+380058",

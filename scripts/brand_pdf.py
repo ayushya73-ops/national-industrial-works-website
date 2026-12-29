@@ -15,6 +15,7 @@ PAPER, GREY, LIGHT = HexColor("#F4F5F7"), HexColor("#5B616E"), HexColor("#D9DCE1
 ADDRESS = "B-401, Sky City Arcade, Near Jain Derasar, Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058"
 PHONE = "+91-9825170291  /  +91-9898239345"
 EMAIL = "niw.enquiry@gmail.com"
+WEBSITE = "www.niw-insulation.com"
 HOURS = "9:00 AM - 8:00 PM"
 SERVICES = ["HOT & COLD INSULATION", "SOUND INSULATION", "DUCTING & DUCT INSULATION", "FALSE CEILING", "FALSE FLOORING", "EPOXY COATING"]
 

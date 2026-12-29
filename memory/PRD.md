@@ -39,6 +39,7 @@
 - 2026-12-29: Testimonials section (6 SAMPLE quotes, anonymous roles/industries, no real names or client companies) after Clients; data in content.js TESTIMONIALS
 - 2026-12-29: Footer "Find our office" Google Maps QR (/img/office-location-qr.png, decoded & verified) + clickable link; COMPANY.mapsUrl
 - 2026-12-29: Brochure download gated behind lead form (name, mobile, company, email, service, site location — all required). POST /api/brochure-requests saves lead + emails owner (OWNER_EMAIL=niw.enquiry@gmail.com) via Emergent managed email (emailer.py/email_guard.py), returns 30-day token URL; GET /api/brochure/download?token= serves PDF from backend/files (no longer public). /brochure page gated (localStorage flag). Admin inbox shows brochure downloads + email status. Rate limit 5/10min per IP.
+- 2026-12-29: Website www.niw-insulation.com added to letterhead (header), visiting card (back), brochure (cover + last page); letterhead tagline moved next to WORKS; brochure last page contact block re-laid out (3 cols). Production URL: https://company-hub-402.emergent.host (needs re-publish for changes)
 - P0: Replace placeholders (address, mobile, email, hours, stats numbers) when user shares
 - P1: Client logos / past projects gallery, WhatsApp button, email alerts for enquiries
 - P2: SEO setup, project detail pages

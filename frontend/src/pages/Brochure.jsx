@@ -60,8 +60,8 @@ const Cover = () => (
           {SERVICES.map((s) => <span key={s.id} className="border border-white/30 bg-black/40 px-3 py-1.5 font-mono text-[11px] uppercase tracking-wider">{s.title}</span>)}
         </div>
         <div className="heat-gradient mt-10 h-1 w-full" />
-        <div className="mt-4 flex justify-between font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-300">
-          <span>{COMPANY.phone}</span><span>{COMPANY.email}</span>
+        <div className="mt-4 flex flex-wrap justify-between gap-x-6 gap-y-1 font-mono text-[10px] uppercase tracking-[0.15em] text-zinc-300">
+          <span>{COMPANY.phone}</span><span className="text-[#FF5C00]">{COMPANY.website}</span><span>{COMPANY.email}</span>
         </div>
       </div>
     </div>
@@ -143,12 +143,12 @@ const ReachPage = () => (
         <div className="flex h-[46px] items-center justify-center bg-[#FF5C00] px-1.5 text-center font-display text-[11px] font-black uppercase leading-none text-black">& many more</div>
       </div>
     </div>
-    <div className="mt-auto bg-[#08090B] p-10 text-white">
+    <div className="mb-12 mt-auto bg-[#08090B] p-8 text-white">
       <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">04 — Get in touch</div>
       <h2 className="mt-4 font-display text-5xl font-black uppercase leading-[0.9]">Let's insulate your next project.</h2>
-      <div className="mt-8 grid grid-cols-2 gap-6 text-[14px]">
-        {[["Office", COMPANY.address], ["Mobile", COMPANY.phone], ["Email", COMPANY.email], ["Hours", COMPANY.hours]].map(([k, v]) => (
-          <div key={k}><div className="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-400">{k}</div><div className="mt-1">{v}</div></div>
+      <div className="mt-6 grid grid-cols-3 gap-x-6 gap-y-4 text-[13px]">
+        {[["Office", COMPANY.address], ["Mobile", COMPANY.phone], ["Email", COMPANY.email], ["Website", COMPANY.website], ["Hours", COMPANY.hours]].map(([k, v]) => (
+          <div key={k} className={k === "Office" ? "col-span-2" : ""}><div className="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-400">{k}</div><div className="mt-1">{v}</div></div>
         ))}
       </div>
       <div className="heat-gradient mt-8 h-1 w-full" />

@@ -1,7 +1,7 @@
 from reportlab.lib.units import inch, mm
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor
-from brand_pdf import INK, HOT, COLD, PAPER, GREY, LIGHT, ADDRESS, PHONE, EMAIL, logo, heat_bar, spaced
+from brand_pdf import INK, HOT, COLD, PAPER, GREY, LIGHT, ADDRESS, PHONE, EMAIL, WEBSITE, logo, heat_bar, spaced
 
 # 3.5 x 2 in card + 3 mm bleed on every side
 B = 3 * mm
@@ -62,8 +62,8 @@ def back(c):
     c.drawString(x, top, NAME)
     spaced(c, "BS", 6.4, x, top - 12, ROLE.upper(), 1.6, HOT)
     heat_bar(c, x, top - 22, 40, 1.4)
-    rows = [("M", PHONE), ("E", EMAIL), ("A", "B-401, Sky City Arcade, Near Jain Derasar,"), ("", "Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058")]
-    y = top - 40
+    rows = [("M", PHONE), ("E", EMAIL), ("W", WEBSITE), ("A", "B-401, Sky City Arcade, Near Jain Derasar,"), ("", "Club O7 Road, Shela, Ahmedabad, Gujarat, India - 380058")]
+    y = top - 36
     for k, v in rows:
         if k:
             c.setFillColor(HOT)
@@ -74,7 +74,7 @@ def back(c):
         c.setFont("BR", 7.2)
         c.setFillColor(INK)
         c.drawString(x + 12, y, v)
-        y -= 11.5
+        y -= 10.5
     logo(c, W - B - S - 30, B + S + 2, 22)
     spaced(c, "BS", 5.2, x, B + S + 4, "NATIONAL INDUSTRIAL WORKS", 1.4, GREY)
 

@@ -19,6 +19,6 @@ export const Eyebrow = ({ children, color = "text-[#FF5C00]" }) => (
 export const scrollToId = (id) => {
   const el = document.getElementById(id);
   if (!el) return;
-  if (window.__lenis) window.__lenis.scrollTo(el, { offset: -72 });
-  else el.scrollIntoView({ behavior: "smooth" });
+  const top = el.getBoundingClientRect().top + window.scrollY - 72;
+  window.scrollTo({ top, behavior: "smooth" });
 };

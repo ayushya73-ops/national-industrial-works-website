@@ -13,7 +13,7 @@ export const About = () => {
         <div className="lg:col-span-5">
           <Reveal><Eyebrow>01 — Who we are</Eyebrow></Reveal>
           <div className="relative mt-8 h-[420px] overflow-hidden sm:h-[520px]" style={{ clipPath: "polygon(0 0, 88% 0, 100% 12%, 100% 100%, 0 100%)" }}>
-            <motion.img src="/img/team.jpg" alt="Completed industrial facility" style={{ y, scale: 1.2 }} className="absolute inset-0 h-full w-full object-cover" />
+            <motion.img src="/img/team.jpg" alt="Completed industrial facility" loading="lazy" decoding="async" style={{ y, scale: 1.2 }} className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
             <div className="absolute bottom-6 left-6 font-mono text-xs uppercase tracking-[0.25em] text-zinc-200">Site → Survey → Seal</div>
           </div>

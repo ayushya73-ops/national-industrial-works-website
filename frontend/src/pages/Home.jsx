@@ -13,10 +13,8 @@ import { BrochureCTA } from "../components/BrochureCTA";
 import { Contact } from "../components/Contact";
 import { Footer } from "../components/Footer";
 import { scrollToId } from "../components/Reveal";
-import { useLenis } from "../hooks/useLenis";
 
 export default function Home() {
-  useLenis();
   const { hash } = useLocation();
   useEffect(() => {
     if (!hash) return undefined;

@@ -52,7 +52,7 @@ const HeroImage = () => {
           className="absolute inset-0"
         >
           <motion.img
-            src="/img/hero.jpg" alt="Insulated industrial pipelines"
+            src="/img/hero.jpg" alt="Insulated industrial pipelines" fetchpriority="high" decoding="async"
             style={{ y: imgY, scale: 1.18 }}
             className="absolute inset-0 h-full w-full object-cover"
             data-testid="hero-image"

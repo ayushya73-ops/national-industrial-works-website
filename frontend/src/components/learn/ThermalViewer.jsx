@@ -7,9 +7,7 @@ const CY = 270;
 
 const Shimmer = ({ id }) => (
   <filter id={id} x="-10%" y="-40%" width="120%" height="180%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.06" numOctaves="2" seed="3">
-      <animate attributeName="baseFrequency" dur="6s" values="0.012 0.06;0.016 0.09;0.012 0.06" repeatCount="indefinite" />
-    </feTurbulence>
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.06" numOctaves="2" seed="3" />
     <feDisplacementMap in="SourceGraphic" scale="38" />
     <feGaussianBlur stdDeviation="10" />
   </filter>

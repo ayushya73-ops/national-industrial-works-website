@@ -23,7 +23,7 @@ export const Footer = () => (
           <a href={COMPANY.mapsUrl} target="_blank" rel="noopener noreferrer" data-testid="footer-qr-link"
             className="group mt-4 flex items-center gap-4">
             <span className="block rounded-sm bg-white p-2 transition-transform duration-300 group-hover:-translate-y-1">
-              <img src="/img/office-location-qr.png" alt="QR code for office location on Google Maps" className="h-32 w-32" />
+              <img src="/img/office-location-qr.png" alt="QR code for office location on Google Maps" loading="lazy" decoding="async" className="h-32 w-32" />
             </span>
             <span className="text-sm text-zinc-300">
               Scan with your phone camera for directions on Google Maps

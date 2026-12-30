@@ -7,7 +7,6 @@ import { Reveal, Eyebrow, scrollToId } from "../components/Reveal";
 import { SavingsLab } from "../components/learn/SavingsLab";
 import { ThicknessGuide } from "../components/learn/ThicknessGuide";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "../components/ui/accordion";
-import { useLenis } from "../hooks/useLenis";
 import { BASICS, BENEFITS, RISKS, MATCH, FAQ } from "../data/learn";
 
 const EASE = [0.76, 0, 0.24, 1];
@@ -38,7 +37,7 @@ const Hero = () => (
       <div className="lg:col-span-5">
         <motion.div initial={{ clipPath: "inset(100% 0 0 0)" }} animate={{ clipPath: "inset(0% 0 0 0)" }} transition={{ duration: 1.3, delay: 0.4, ease: EASE }}
           className="relative h-[380px] overflow-hidden sm:h-[520px]">
-          <img src="/img/hotcold.jpg" alt="Insulated pipelines in a plant" className="h-full w-full object-cover" />
+          <img src="/img/hotcold.jpg" alt="Insulated pipelines in a plant" fetchpriority="high" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#08090B] via-transparent to-transparent" />
           <div className="absolute bottom-6 left-6 right-6 border border-white/15 bg-black/70 p-4 backdrop-blur-md">
             <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">Think of it as</div>
@@ -115,7 +114,7 @@ const Benefits = () => (
           <h2 className="mt-6 font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-6xl">What you <span className="text-[#FF5C00]">risk</span></h2></Reveal>
         <div className="mt-8">{RISKS.map((r, i) => <ListCard key={r.t} item={r} i={i} />)}</div>
         <Reveal><div className="mt-10 overflow-hidden" style={{ clipPath: "polygon(0 0, 92% 0, 100% 16%, 100% 100%, 0 100%)" }}>
-          <img src="/img/ducting.jpg" alt="Air ducts" className="h-56 w-full object-cover opacity-80" />
+          <img src="/img/ducting.jpg" alt="Air ducts" loading="lazy" decoding="async" className="h-56 w-full object-cover opacity-80" />
         </div></Reveal>
       </div>
     </div>
@@ -171,7 +170,6 @@ const Cta = () => (
 );
 
 export default function WhyInsulation() {
-  useLenis();
   useEffect(() => {
     document.title = "Why Insulation Matters | National Industrial Works";
     window.scrollTo(0, 0);

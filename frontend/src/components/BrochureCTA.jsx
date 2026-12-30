@@ -38,7 +38,7 @@ export const BrochureCTA = () => {
             transition={{ duration: 1.1, delay: 0.1 * i, ease: [0.22, 1, 0.36, 1] }}
             className="absolute h-[300px] w-[212px] overflow-hidden bg-[#08090B] shadow-2xl sm:h-[360px] sm:w-[254px]"
             style={{ zIndex: i === 1 ? 3 : 1 }}>
-            <img src={["/img/epoxy.jpg", "/img/hero.jpg", "/img/hotcold.jpg"][i]} alt="" className="h-3/5 w-full object-cover opacity-80" />
+            <img src={["/img/epoxy.jpg", "/img/hero.jpg", "/img/hotcold.jpg"][i]} alt="" loading="lazy" decoding="async" className="h-3/5 w-full object-cover opacity-80" />
             <div className="p-4 text-white">
               <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#FF5C00]">NIW · 0{i + 1}</div>
               <div className="mt-2 font-display text-xl font-extrabold uppercase leading-none">{["Surfaces", "National Industrial Works", "Thermal"][i]}</div>

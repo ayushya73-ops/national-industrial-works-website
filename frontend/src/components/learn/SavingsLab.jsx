@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { animate } from "framer-motion";
 import { Flame, Snowflake, RotateCcw, Droplets, Check } from "lucide-react";
 import { ThermalViewer } from "./ThermalViewer";
+import { SavingsStory } from "./SavingsStory";
 import {
   SIZES, FUELS, COLD_MATERIALS, HOT_THICK, COLD_THICK, HOT_DEFAULT, COLD_DEFAULT,
   hotAnalysis, coldAnalysis, inrShort, num,
@@ -147,13 +148,43 @@ const Chip = ({ ok, text, icon }) => (
   </div>
 );
 
+const PRESETS = [
+  { id: "pharma", mode: "hot", title: "Pharma steam header", tag: "Steam · 170°C", p: { ...HOT_DEFAULT } },
+  { id: "textile", mode: "hot", title: "Textile process steam", tag: "Steam · 180°C", p: { ...HOT_DEFAULT, size: "80", tf: 180, length: 250, fuel: "biomass", price: 7 } },
+  { id: "chemical", mode: "hot", title: "Chemical thermic fluid", tag: "Hot oil · 260°C", p: { ...HOT_DEFAULT, size: "100", tf: 260, length: 40, thickMm: 75, fuel: "png", price: 50 } },
+  { id: "dairy", mode: "cold", title: "Dairy chilled water", tag: "Chilled · 6°C", p: { ...COLD_DEFAULT, tf: 6, length: 150, rh: 70, price: 9 } },
+  { id: "office", mode: "cold", title: "Office AC chilled line", tag: "Chilled · 7°C", p: { ...COLD_DEFAULT, size: "150", length: 120, hours: 12, days: 300 } },
+];
+
+const Presets = ({ active, pick }) => (
+  <div data-testid="lab-presets">
+    <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">Pick a live example close to your plant</div>
+    <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+      {PRESETS.map((x) => {
+        const on = active === x.id;
+        const Icon = x.mode === "hot" ? Flame : Snowflake;
+        return (
+          <button key={x.id} onClick={() => pick(x)} data-testid={`preset-${x.id}`}
+            className={`group border p-4 text-left transition-colors ${on ? (x.mode === "hot" ? "border-[#FF5C00] bg-[#FF5C00]/15" : "border-[#00D2FF] bg-[#00D2FF]/10") : "border-white/10 bg-[#14171E] hover:border-white/30"}`}>
+            <Icon size={16} className={x.mode === "hot" ? "text-[#FF5C00]" : "text-[#00D2FF]"} />
+            <div className="mt-3 font-display text-lg font-bold uppercase leading-tight text-white">{x.title}</div>
+            <div className="mt-1 font-mono text-[10px] uppercase tracking-wider text-zinc-400">{x.tag}</div>
+          </button>
+        );
+      })}
+    </div>
+  </div>
+);
+
 export const SavingsLab = () => {
   const [mode, setMode] = useState("hot");
   const [hotP, setHotP] = useState(HOT_DEFAULT);
   const [coldP, setColdP] = useState(COLD_DEFAULT);
+  const [preset, setPreset] = useState("pharma");
   const hot = mode === "hot";
   const p = hot ? hotP : coldP;
-  const set = (patch) => (hot ? setHotP({ ...hotP, ...patch }) : setColdP({ ...coldP, ...patch }));
+  const set = (patch) => { setPreset(null); return hot ? setHotP({ ...hotP, ...patch }) : setColdP({ ...coldP, ...patch }); };
+  const pick = (x) => { setPreset(x.id); setMode(x.mode); return x.mode === "hot" ? setHotP(x.p) : setColdP(x.p); };
   const odMm = SIZES.find((s) => s.id === p.size)?.od ?? 60.3;
   const a = useMemo(() => (hot ? hotAnalysis({ ...p, odMm }) : coldAnalysis({ ...p, odMm })), [hot, p, odMm]);
   const size = SIZES.find((s) => s.id === p.size)?.label;
@@ -163,17 +194,19 @@ export const SavingsLab = () => {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="inline-flex rounded-full border border-white/15 p-1">
           {[["hot", "Hot insulation", "· steam line", Flame], ["cold", "Cold insulation", "· chilled water", Snowflake]].map(([m, l, extra, Icon]) => (
-            <button key={m} onClick={() => setMode(m)} data-testid={`lab-tab-${m}`}
+            <button key={m} onClick={() => { setMode(m); setPreset(null); }} data-testid={`lab-tab-${m}`}
               className={`inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors sm:px-5 ${mode === m ? (m === "hot" ? "bg-[#FF5C00] text-black" : "bg-[#00D2FF] text-black") : "text-zinc-300 hover:text-white"}`}>
               <Icon size={14} /> {l}<span className="hidden sm:inline">{extra}</span>
             </button>
           ))}
         </div>
-        <button onClick={() => (hot ? setHotP(HOT_DEFAULT) : setColdP(COLD_DEFAULT))} data-testid="lab-reset"
+        <button onClick={() => pick(PRESETS.find((x) => x.mode === mode))} data-testid="lab-reset"
           className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-zinc-400 hover:text-white">
           <RotateCcw size={13} /> Load live example
         </button>
       </div>
+
+      <div className="mt-6"><Presets active={preset} pick={pick} /></div>
 
       <div className="mt-5 border-l-2 border-[#E5A93C] bg-[#14171E] px-5 py-4 text-sm leading-relaxed text-zinc-200" data-testid="lab-example-text">
         <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#E5A93C]">Live example · </span>
@@ -186,7 +219,10 @@ export const SavingsLab = () => {
         <ThermalViewer mode={mode} ta={p.ta} tf={p.tf} insSurface={a.i.surface} bareSweat={a.b.sweating} thickMm={p.thickMm} odMm={odMm} />
       </div>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-12">
+      <div className="mt-8"><SavingsStory mode={mode} a={a} p={p} resetKey={`${mode}-${preset}`} /></div>
+
+      <div className="mt-14 font-display text-3xl font-extrabold uppercase tracking-tight">Fine-tune it for your plant</div>
+      <div className="mt-6 grid gap-10 lg:grid-cols-12">
         <div className="lg:col-span-5"><Inputs mode={mode} p={p} set={set} /></div>
         <div className="lg:col-span-7"><Results mode={mode} a={a} p={p} /></div>
       </div>

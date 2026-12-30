@@ -122,7 +122,7 @@ export const CLIENTS = [
 export const TESTIMONIALS = [
   { q: "Their team insulated our entire steam line network during a planned shutdown and finished a day early. Heat loss dropped noticeably and the finish is very neat.", who: "Plant Head", org: "Pharmaceutical Manufacturer, Gujarat", svc: "Hot Insulation" },
   { q: "Our chilled water lines used to sweat and drip all summer. After NIW's cold insulation, the problem is completely gone.", who: "Maintenance Manager", org: "Food Processing Unit", svc: "Cold Insulation" },
-  { q: "Professional supervisors, disciplined workers and a clear quotation with no surprises. Exactly what we look for in a contractor.", who: "Purchase Manager", org: "Chemical Industry", svc: "Turnkey Package" },
+  { q: "Professional supervisors, disciplined workers and a clear quotation with no surprises. Exactly what we look for in an agent.", who: "Purchase Manager", org: "Chemical Industry", svc: "Turnkey Package" },
   { q: "The epoxy flooring in our warehouse is seamless, easy to clean and has held up perfectly under forklift traffic.", who: "Operations Head", org: "Textile Processing House", svc: "Epoxy Coating" },
   { q: "Duct installation and duct insulation were completed with minimal disturbance to our running office.", who: "Admin Manager", org: "Corporate Office, Ahmedabad", svc: "Ducting" },
   { q: "They anticipated issues before they became problems. The sound insulation around our DG set made a big difference.", who: "Project Engineer", org: "Engineering Company", svc: "Sound Insulation" },

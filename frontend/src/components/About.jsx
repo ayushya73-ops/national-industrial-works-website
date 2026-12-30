@@ -21,7 +21,7 @@ export const About = () => {
         <div className="lg:col-span-7 lg:pl-10 lg:pt-16">
           <Reveal>
             <h2 className="font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-6xl">
-              One contractor. <span className="text-[#FF5C00]">Six specialities.</span> Zero compromise on finish.
+              One agent. <span className="text-[#FF5C00]">Six specialities.</span> Zero compromise on finish.
             </h2>
           </Reveal>
           <Reveal delay={0.1}>

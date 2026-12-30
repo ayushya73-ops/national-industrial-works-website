@@ -54,7 +54,7 @@ const Cover = () => (
             </div>
           ))}
         </div>
-        <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Insulation & Industrial Finishing Contractors</div>
+        <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">Insulation & Industrial Finishing Agents</div>
         <h1 className="mt-6 font-display text-[112px] font-black uppercase leading-[0.85] tracking-tight">National<br />Industrial<br /><span className="text-[#FF5C00]">Works</span></h1>
         <div className="mt-8 flex flex-wrap gap-2">
           {SERVICES.map((s) => <span key={s.id} className="border border-white/30 bg-black/40 px-3 py-1.5 font-mono text-[11px] uppercase tracking-wider">{s.title}</span>)}
@@ -71,7 +71,7 @@ const Cover = () => (
 const AboutPage = () => (
   <div className="flex h-full flex-col p-14">
     <div className="font-mono text-xs uppercase tracking-[0.3em] text-[#FF5C00]">01 — About us · Est. {COMPANY.est}</div>
-    <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">One contractor.<br />Six specialities.</h2>
+    <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.9] tracking-tight">One agent.<br />Six specialities.</h2>
     <p className="mt-6 text-[15px] leading-relaxed text-zinc-700">{COMPANY.history}</p>
     <div className="mt-8 h-[300px] overflow-hidden" style={{ clipPath: "polygon(0 0, 92% 0, 100% 14%, 100% 100%, 0 100%)" }}>
       <img src="/img/team.jpg" alt="" className="h-full w-full object-cover" />

@@ -5,7 +5,7 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { Reveal, Eyebrow, scrollToId } from "../components/Reveal";
 import { SavingsLab } from "../components/learn/SavingsLab";
-import { SavingsTables, METHOD } from "../components/learn/SavingsTables";
+import { ThicknessGuide } from "../components/learn/ThicknessGuide";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "../components/ui/accordion";
 import { useLenis } from "../hooks/useLenis";
 import { BASICS, BENEFITS, RISKS, MATCH, FAQ } from "../data/learn";
@@ -81,19 +81,10 @@ const Compare = () => (
 
 const Analysis = () => (
   <section className="mx-auto max-w-[1400px] px-5 py-24 sm:px-8" data-testid="learn-analysis">
-    <Reveal><Eyebrow color="text-[#E5A93C]">Detailed analysis</Eyebrow>
-      <h2 className="mt-6 font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-6xl">Energy & cost, <span className="text-[#FF5C00]">size by size</span></h2>
-      <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">Yearly saving for every 1 metre of pipe. Multiply by your pipe length to see the full picture.</p></Reveal>
-    <Reveal delay={0.1}><div className="mt-12"><SavingsTables /></div></Reveal>
-    <Reveal delay={0.1}>
-      <div className="mt-10 border border-white/10 p-6 sm:p-8" data-testid="learn-method">
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">How we calculate</div>
-        <ul className="mt-4 grid gap-3 text-sm leading-relaxed text-zinc-300 md:grid-cols-2">
-          {METHOD.map((m) => <li key={m} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF5C00]" />{m}</li>)}
-        </ul>
-        <p className="mt-5 text-xs text-zinc-400">Figures are engineering estimates for guidance. Your actual saving depends on site conditions — we confirm it during a free site survey.</p>
-      </div>
-    </Reveal>
+    <Reveal><Eyebrow color="text-[#E5A93C]">Thickness guide</Eyebrow>
+      <h2 className="mt-6 font-display text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-6xl">How thick should <span className="text-[#FF5C00]">your insulation</span> be?</h2>
+      <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">Find your pipe size (NB) and operating temperature to see the thickness we recommend, for both hot and cold lines.</p></Reveal>
+    <Reveal delay={0.1}><div className="mt-12"><ThicknessGuide /></div></Reveal>
   </section>
 );
 
